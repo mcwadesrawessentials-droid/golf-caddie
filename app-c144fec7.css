@@ -1087,3 +1087,4 @@ h2 { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
 .db-shots { display: grid; gap: 8px; }
 .db-shot { padding: 10px 16px; min-height: 60px; }
 .db-shot b { display: block; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rt-lie.on { background: #fff; color: #0b0f0d; }
