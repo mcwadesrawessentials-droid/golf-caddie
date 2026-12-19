@@ -714,3 +714,11 @@ ul.plain { margin: 6px 0 0; padding-left: 18px; color: var(--c-text-2); display:
 .backup .title { font-weight: 800; }
 .unmapped { display: grid; gap: 8px; margin-bottom: 8px; } .unmapped .title { font-weight: 800; font-size: 16px; }
 .manualyd { display: grid; grid-template-columns: auto 1fr auto auto; gap: 6px; align-items: center; } .manualyd .field { text-align: center; font-size: 18px; font-weight: 800; min-width: 0; }
+
+.li.picked { border-color: #f4c430; background: rgba(244,196,48,.08); }
+.li:disabled { opacity: 1; }
+.li:disabled:not(.picked) { opacity: .5; }
+.rowstatus { margin-top: 6px; font-size: 13px; font-weight: 700; color: #f4c430; }
+.rowstatus.err { color: #ff6b5e; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin { display: inline-block; width: 18px; height: 18px; border: 2.5px solid rgba(244,196,48,.3); border-top-color: #f4c430; border-radius: 50%; animation: spin .8s linear infinite; }
