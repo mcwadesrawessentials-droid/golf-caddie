@@ -712,3 +712,5 @@ ul.plain { margin: 6px 0 0; padding-left: 18px; color: var(--c-text-2); display:
 .lg.plain { color: #fff; text-shadow: 0 0 3px #000, 0 0 3px #000; padding-left: 0; }
 .backup.due { border-color: rgba(244,196,48,.6); }
 .backup .title { font-weight: 800; }
+.unmapped { display: grid; gap: 8px; margin-bottom: 8px; } .unmapped .title { font-weight: 800; font-size: 16px; }
+.manualyd { display: grid; grid-template-columns: auto 1fr auto auto; gap: 6px; align-items: center; } .manualyd .field { text-align: center; font-size: 18px; font-weight: 800; min-width: 0; }
