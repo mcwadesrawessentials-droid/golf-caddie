@@ -1270,3 +1270,8 @@ body, .screen { background: #07090b; }
 .teachbtn.done { border-color: rgba(92, 242, 160, 0.5); } .teachbtn.done em { color: var(--mint); }
 .teachbtn .sw { width: 14px; height: 14px; border-radius: 50%; background: #7ddc8f; }
 .teachbtn .sw-tee { background: #fff; } .teachbtn .sw-bunker { background: #e3b66a; } .teachbtn .sw-water { background: #5fd4ec; } .teachbtn .sw-woods { background: #2f6b45; }
+.seg { border-radius: 22px; padding: 4px; }
+.seg > button, .seg button { border-radius: 18px; min-height: 42px; }
+.seg > button[aria-checked="true"], .seg button[aria-checked="true"] { background: #fff; color: #0b0d10; font-weight: 700; }
+.stat .v { white-space: nowrap; }
+.card .stat .v { font-size: 27px; }
