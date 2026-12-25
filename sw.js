@@ -1,14 +1,19 @@
-/* App-shell cache. 4ef365ecf3 is replaced at build time so each deploy gets its own cache. */
-const CACHE = "caddie-4ef365ecf3";
-const SHELL = ["./", "./index.html", "./main-7vpf29jy.js", "./app-e5596fb6.css"];
+/* App-shell cache. 9dbcd79eea is replaced at build time so each deploy gets its own cache. */
+const CACHE = "caddie-9dbcd79eea";
+const SHELL = ["./", "./index.html", "./main-x31a5rcg.js", "./app-4d0c34b9.css"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE && k.startsWith("caddie-")).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE && k !== "caddie-tiles" && k.startsWith("caddie-")).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url);
+  // Satellite tiles: keep every tile seen (and every tile saved by a course preview) for offline play.
+  if (e.request.method === "GET" && u.hostname === "server.arcgisonline.com" && u.pathname.includes("/tile/")) {
+    e.respondWith(caches.open("caddie-tiles").then((c) => c.match(e.request, { ignoreVary: true }).then((hit) => hit || fetch(e.request).then((r) => { if (r.ok || r.type === "opaque") c.put(e.request, r.clone()); return r; }))));
+    return;
+  }
   if (e.request.method !== "GET" || u.origin !== self.location.origin) return; // data APIs go straight to the network
   // The page itself: newest from the network when there is signal, the saved copy when there isn't.
   if (e.request.mode === "navigate") {
