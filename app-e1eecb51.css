@@ -1746,3 +1746,7 @@ body, .screen { background: #07090b; }
 .pl-ask .r .y { flex: 1.6; background: var(--flag); color: #16120a; }
 .mp-panel > .mp-main { flex: none; }
 .mp-green.draft { border-style: dashed; border-color: var(--flag); background: rgba(255, 255, 255, 0.85); }
+
+.mp-selbar { align-items: center; padding: 6px 6px 6px 15px; gap: 10px; pointer-events: auto; }
+.mp-selbar .mp-del { height: 34px; padding: 0 14px; border-radius: 10px; border: 0; background: #e5484d; color: #fff; font-size: 14px; font-weight: 800; }
+.mp-selbar .mp-x { width: 34px; height: 34px; border-radius: 10px; border: 0; background: var(--g2); color: #fff; font-size: 15px; font-weight: 800; }
