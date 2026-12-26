@@ -12,6 +12,7 @@ for(let tx=Math.floor(x0/256);tx<=Math.floor((x0+W)/256);tx++)for(let ty=Math.fl
  h+=`<img src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${ty}/${tx}" style="left:${tx*256-x0}px;top:${ty*256-y0}px">`;
 if(step>0){for(let x=0;x<W;x+=step)h+=`<div class=g style="left:${x}px"></div><div class=l style="left:${x+2}px;top:2px">${x}</div>`;
 for(let y=0;y<H;y+=step)h+=`<div class=h style="top:${y}px"></div><div class=l style="left:2px;top:${y+2}px">${y}</div>`;}
+(q.get('pts')||'').split(';').filter(Boolean).forEach((t,i)=>{const [a,b]=t.split(',').map(Number);const si=Math.sin(a*Math.PI/180);const px=(b+180)/360*s-x0,py=(0.5-Math.log((1+si)/(1-si))/(4*Math.PI))*s-y0;h+=`<div class=c style="left:${px}px;top:${py}px;border-color:#0ff;width:18px;height:18px;margin:-9px"></div><div class=l style="left:${px+10}px;top:${py-16}px;color:#0ff">${i+1}</div>`;});
 h+=`<div class=c style="left:${W/2}px;top:${H/2}px"></div><div class=l style="right:4px;bottom:4px">${W}x${H} z${z}</div>`;
 m.innerHTML=h;
 </script>
