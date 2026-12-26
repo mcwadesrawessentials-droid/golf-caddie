@@ -1,6 +1,6 @@
-/* App-shell cache. a68e4d113a is replaced at build time so each deploy gets its own cache. */
-const CACHE = "caddie-a68e4d113a";
-const SHELL = ["./", "./index.html", "./main-k2pampnh.js", "./app-3d2a9f71.css"];
+/* App-shell cache. cce0e0b49d is replaced at build time so each deploy gets its own cache. */
+const CACHE = "caddie-cce0e0b49d";
+const SHELL = ["./", "./index.html", "./main-fwryrwt1.js", "./app-a98072bd.css"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });

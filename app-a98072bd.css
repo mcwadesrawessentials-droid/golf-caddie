@@ -1742,3 +1742,4 @@ body, .screen { background: #07090b; }
 .pl-ask .r button { flex: 1; height: 50px; border: 0; border-radius: 15px; background: var(--g2); color: #fff; font-size: 15.5px; font-weight: 800; }
 .pl-ask .r .y { flex: 1.6; background: var(--flag); color: #16120a; }
 .mp-panel > .mp-main { flex: none; }
+.mp-green.draft { border-style: dashed; border-color: var(--flag); background: rgba(255, 255, 255, 0.85); }
