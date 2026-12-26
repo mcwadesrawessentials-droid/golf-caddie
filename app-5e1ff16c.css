@@ -1750,3 +1750,5 @@ body, .screen { background: #07090b; }
 .mp-selbar .mp-del { height: 34px; padding: 0 14px; border-radius: 10px; border: 0; background: #e5484d; color: #fff; font-size: 14px; font-weight: 800; }
 .mp-selbar .mp-x { width: 34px; height: 34px; border-radius: 10px; border: 0; background: var(--g2); color: #fff; font-size: 15px; font-weight: 800; }
 .mp-chip.c-tee i { background: var(--flag); }
+.mp-move { width: 40px; height: 40px; border-radius: 50%; background: rgba(20, 23, 26, 0.85); border: 2px solid #fff; display: grid; place-items: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6); }
+.mp-move svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
