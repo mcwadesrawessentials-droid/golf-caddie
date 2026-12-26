@@ -1758,3 +1758,10 @@ body, .screen { background: #07090b; }
 .mp-saved.bad { background: #e5484d; color: #fff; }
 .mp-safe { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 13px; color: #c3cad0; font-weight: 600; }
 .mp-hint.ov { bottom: calc(env(safe-area-inset-bottom, 0px) + 278px); }
+.cloud-pill { padding: 5px 10px; border-radius: 10px; background: rgba(20, 23, 26, 0.9); color: #9fe0b0; font-size: 12px; font-weight: 800; pointer-events: none; white-space: nowrap; }
+.cloud-pill.saving { color: #e6e9ec; }
+.cloud-pill.offline { color: var(--flag); }
+.mp-cloud { position: absolute; z-index: 7; right: 14px; top: calc(env(safe-area-inset-top, 0px) + 104px); }
+.pl-cloud { position: absolute; z-index: 8; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 96px); }
+.home-top { display: flex; align-items: center; justify-content: space-between; }
+.cloud-pill.nokey { background: #e5484d; color: #fff; }
