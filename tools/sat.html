@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>sat</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}#m{position:relative;width:100vw;height:100vh;overflow:hidden}#m img{position:absolute;width:256px;height:256px}
+.g{position:absolute;border-left:1px solid rgba(255,255,0,.55);top:0;bottom:0}.h{position:absolute;border-top:1px solid rgba(255,255,0,.55);left:0;right:0}
+.l{position:absolute;font:bold 11px monospace;color:#ff0;text-shadow:0 0 3px #000,0 0 3px #000}.c{position:absolute;width:14px;height:14px;margin:-7px;border:2px solid #f0f;border-radius:50%}</style>
+<div id=m></div><script>
+const q=new URLSearchParams(location.search),lat=+q.get('lat'),lon=+q.get('lon'),z=+q.get('z'),step=+(q.get('grid')||100);
+const W=innerWidth,H=innerHeight,s=256*2**z,sin=Math.sin(lat*Math.PI/180);
+const cx=(lon+180)/360*s, cy=(0.5-Math.log((1+sin)/(1-sin))/(4*Math.PI))*s;
+const m=document.getElementById('m');let h='';
+const x0=cx-W/2,y0=cy-H/2;
+for(let tx=Math.floor(x0/256);tx<=Math.floor((x0+W)/256);tx++)for(let ty=Math.floor(y0/256);ty<=Math.floor((y0+H)/256);ty++)
+ h+=`<img src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${ty}/${tx}" style="left:${tx*256-x0}px;top:${ty*256-y0}px">`;
+if(step>0){for(let x=0;x<W;x+=step)h+=`<div class=g style="left:${x}px"></div><div class=l style="left:${x+2}px;top:2px">${x}</div>`;
+for(let y=0;y<H;y+=step)h+=`<div class=h style="top:${y}px"></div><div class=l style="left:2px;top:${y+2}px">${y}</div>`;}
+h+=`<div class=c style="left:${W/2}px;top:${H/2}px"></div><div class=l style="right:4px;bottom:4px">${W}x${H} z${z}</div>`;
+m.innerHTML=h;
+</script>
