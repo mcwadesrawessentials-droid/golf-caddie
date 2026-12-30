@@ -1793,3 +1793,39 @@ body, .screen { background: #07090b; }
 .pl-fixrow { display: flex; gap: 10px; align-items: stretch; }
 .pl-fixrow .pl-main { flex: 1; }
 .pl-mapfix { flex: 1.3; border: 0; border-radius: 16px; background: #23282d; color: #fff; font-weight: 800; font-size: 14px; padding: 0 12px; min-height: 56px; }
+
+/* Late start, missed holes, left hand */
+.pl-behind { position: absolute; left: 0; bottom: -40px; height: 34px; padding: 0 14px; border: 0; border-radius: 12px; background: rgba(20, 23, 26, 0.94); color: var(--flag); font-size: 13.5px; font-weight: 800; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45); }
+.pl-top { overflow: visible; }
+.pl-top > .pl-hole { border-radius: 24px 0 0 24px; }
+.pl-gpsoff { position: absolute; z-index: 9; left: 12px; right: 12px; top: calc(env(safe-area-inset-top, 0px) + 162px); padding: 12px 14px; border-radius: 16px; background: #e5484d; color: #fff; display: flex; flex-direction: column; gap: 3px; }
+.pl-gpsoff b { font-size: 15px; }
+.pl-gpsoff span { font-size: 13px; font-weight: 600; }
+.pl-picker .confirm { background: var(--flag); color: #16120a; }
+.pk-warn { grid-column: 1 / -1; font-size: 13px; font-weight: 700; color: var(--flag); padding: 4px 2px; }
+.pk-hand { grid-column: 1 / -1; height: 46px; border: 0; border-radius: 14px; background: var(--g1); color: #fff; font-weight: 800; font-size: 14px; }
+.pl-ask .r .alt { flex: none; min-width: 52px; font: 400 22px/1 var(--font-n); }
+.pl-catch { position: absolute; z-index: 20; left: 0; right: 0; bottom: 0; max-height: 82%; display: flex; flex-direction: column; padding: 18px 14px calc(env(safe-area-inset-bottom, 0px) + 16px); border-radius: 26px 26px 0 0; background: var(--g0); box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.6); }
+.pc-h { display: flex; flex-direction: column; gap: 4px; padding: 0 4px 12px; }
+.pc-h b { font-size: 20px; }
+.pc-h span { font-size: 14px; color: #c3cad0; font-weight: 600; }
+.pc-list { overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+.pc-row { display: grid; grid-template-columns: 52px 1fr; grid-template-rows: auto auto; gap: 6px 10px; padding: 10px; border-radius: 18px; background: var(--g1); }
+.pc-n { grid-row: 1 / 3; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.pc-n b { font: 400 28px/1 var(--font-n); }
+.pc-n span { font-size: 11px; color: #c3cad0; font-weight: 700; }
+.pc-s, .pc-p { display: flex; gap: 6px; }
+.pc-s button { flex: 1; height: 48px; border: 0; border-radius: 12px; background: var(--g2); color: #fff; font: 400 22px/1 var(--font-n); }
+.pc-p button { flex: 1; height: 38px; border: 0; border-radius: 10px; background: transparent; border: 1.5px solid var(--g2); color: #c3cad0; font-weight: 800; font-size: 13px; }
+.pc-s button.on, .pc-p button.on { background: var(--flag); color: #16120a; border-color: var(--flag); }
+.pc-p button:disabled { opacity: 0.35; }
+.pc-b { display: flex; gap: 10px; padding-top: 14px; }
+.pc-b button { flex: 1; height: 58px; border: 0; border-radius: 18px; font-size: 16px; font-weight: 800; }
+.pc-later { background: var(--g2); color: #fff; }
+.pc-go { background: var(--flag); color: #16120a; }
+/* Left thumb: the bar, the answers and the notes put their main choice on the left. */
+.hand-left .pl-bar { flex-direction: row-reverse; }
+.hand-left .pl-ask .r, .hand-left .pc-b { flex-direction: row-reverse; }
+.hand-left .pl-note { flex-direction: row-reverse; }
+.pl-practice button { min-height: 44px; }
+.pl-yd i, .pl-done .t span { font-size: 14px; color: #c3cad0; }
