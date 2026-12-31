@@ -1829,3 +1829,37 @@ body, .screen { background: #07090b; }
 .hand-left .pl-note { flex-direction: row-reverse; }
 .pl-practice button { min-height: 44px; }
 .pl-yd i, .pl-done .t span { font-size: 14px; color: #c3cad0; }
+
+/* Hole numbers and tees you map yourself */
+.ng { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.ng button { height: 60px; border: 0; border-radius: 14px; background: var(--g1); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 0; }
+.ng b { font: 400 22px/0.95 var(--font-n); }
+.ng span { font-size: 11px; font-weight: 700; color: #c3cad0; line-height: 1.1; }
+.ng .taken { background: transparent; box-shadow: inset 0 0 0 1.5px #4a535b; }
+.ng .taken b { color: #9aa4ab; }
+.ng .sug { box-shadow: inset 0 0 0 2px var(--flag); }
+.ng .on, .ng .ask { background: var(--flag); color: #16120a; box-shadow: none; }
+.ng .on b, .ng .ask b { color: #16120a; }
+.ng .on span, .ng .ask span { color: rgba(22, 18, 10, 0.75); }
+.ng button:disabled { opacity: 0.3; }
+.ng-warn { font-size: 13.5px; font-weight: 700; color: var(--flag); padding: 0 4px; }
+.mp-num { flex: none; width: 66px; height: 58px; border: 0; border-radius: 16px; background: var(--g2); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 0; }
+.mp-num b { font: 400 24px/0.95 var(--font-n); }
+.mp-num small { font-size: 11px; font-weight: 800; color: #c3cad0; }
+.mp-num.none { box-shadow: inset 0 0 0 2px var(--flag); }
+.mp-num.none b { color: var(--flag); }
+.mp-numh { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.mp-numh .mp-link { height: 40px; }
+.mp-tee.est { background: #14171a; border: 3px dashed var(--flag); color: var(--flag); }
+.mp-yd.est { background: #14171a; color: #fff; }
+.mp-yd.est span { color: #c3cad0; }
+.mp-chip.c-set i { background: var(--flag); border-radius: 50%; }
+.pl-picker.num { display: flex; flex-direction: column; gap: 10px; }
+.pl-picker .ng button { height: 58px; }
+.pl-picker .ng .on span, .pl-picker .ng .ask span { color: rgba(22, 18, 10, 0.75); }
+.pl-picker .pk-h { display: flex; flex-direction: column; gap: 3px; padding: 2px 4px; }
+.pl-picker .pk-h b { font-family: inherit; font-weight: 800; font-size: 18px; line-height: 1.2; letter-spacing: 0; }
+.pl-picker .pk-h span { font-size: 13.5px; color: #c3cad0; }
+.pl-picker .pk-act { grid-column: 1 / -1; height: 48px; font-weight: 800; font-size: 14.5px; }
+.pl-picker .pk-set { grid-column: 1 / -1; font-size: 13px; padding: 2px 4px; color: #c3cad0; }
+.pl-ask .r button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 6px; }
