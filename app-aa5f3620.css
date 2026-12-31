@@ -1863,3 +1863,7 @@ body, .screen { background: #07090b; }
 .pl-picker .pk-act { grid-column: 1 / -1; height: 48px; font-weight: 800; font-size: 14.5px; }
 .pl-picker .pk-set { grid-column: 1 / -1; font-size: 13px; padding: 2px 4px; color: #c3cad0; }
 .pl-ask .r button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 6px; }
+.pl-else { position: absolute; right: 0; bottom: -52px; height: 46px; padding: 0 16px; border: 0; border-radius: 14px; background: var(--flag); color: #16120a; font-size: 15px; font-weight: 800; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45); }
+.pl-else b { font: 400 24px/1 var(--font-n); }
+.pl-yds.locating b { opacity: 0.35; }
+.pl-yds.locating .mid i { color: var(--flag); }
